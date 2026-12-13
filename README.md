@@ -16,12 +16,46 @@
 > **It was prompted once.** A single prompt produced this entire project, and no
 > human bugfixes, patches, refactors, or manual edits were applied afterwards.
 > What is published here is exactly what the model produced, shipped as-is, as
-> evidence of that one-shot test. No hardware, infrastructure, or evaluation
-> specifics are included here, intentionally.
+> evidence of that one-shot test. No hardware or infrastructure specifics are
+> included here, intentionally.
 
 A single-page, real-time 3D product experience for a fictional collectible kinetic
 optical instrument. Four chapters — Exhibition, Anatomy, Instrument, Edition — share
 one configuration state and one procedurally built instrument.
+
+## One-shot test metrics
+
+Every number below is reproducible from this repository or its Actions history.
+
+| Metric | Value | Evidence |
+| --- | --- | --- |
+| Human prompts | **1** (the benchmark brief) | Session transcript role scan: every user-role block before handoff is an image echoed from the model's own inspection tools, not a human turn; repo history: the whole project lands in one initial commit |
+| Human bugfixes / manual edits | **0** | `git log main`: three commits, all model-authored — project, CI workflow, README |
+| Session wall-clock | **~3 h** prompt → finished, self-verified site; **~3 h 15 m** → live URL | Workspace filesystem timestamps and one embedded HTTP `Date` header (session local 06:29 start); first commit 09:32:59 −0500; Pages runs minutes later |
+| Self-inspection | **4** screenshot-driven refinement passes; **6** rendering defects self-found and self-fixed (ring-cap shading, protruding seam, hidden trunnions, leaked mobile menu, off-pivot iris blades, clipped exploded stack) | In-repo harness: `shots.mjs`, `probe.mjs` |
+| Automated checks | **13/13 pass, 0 console/page errors** | Reproduce: `node shots.mjs` (headless Edge + CDP); itemised under [Verification](#verification) |
+| Hand-authored source | **3,626 lines / 17 files** (src 3,134 in 14 files; index.html 265; test harness 227 in 2) | This repository |
+| Runtime dependencies | **1** (`three` 0.187); dev-only: vite, typescript, @types/three, playwright-core | `package.json` |
+| Production bundle | single JS chunk, 610 kB raw; **158.7 kB gzip** total (JS 153.8 + CSS 4.9) | Reproduce: `npm run build` |
+| Deployment | GitHub Actions → Pages; runs #49122228667 and #49123261895 `completed success` | Actions tab of this repo |
+
+### Requirements coverage (benchmark brief §3–§6)
+
+| Requirement | Status |
+| --- | --- |
+| Live 3D assembly: mineral plinth, metal yoke, nested gimbals, optical core, adjustable iris, connecting details | Implemented — fully procedural, `src/three/instrument.ts` |
+| Four chapters sharing one configuration state | Implemented — `src/state.ts`, `src/rig.ts` |
+| Motion quality: eased, reversible, interrupt-safe tweens | Implemented — tween system in `src/main.ts` |
+| Responsive, accessible, resilient | Implemented — 0 px overflow at 390, `?nogl=1` fallback, reduced-motion handling, native dialog |
+| Reproducible review + evidence | Implemented — `?review=1`, fixed seed 1337, screenshot harness in-repo |
+| Performance on real GPU hardware | **Not measured** — harness renders through software WebGL; no frame-rate claims made |
+| Touch rotation | Partial by design — horizontal drag + pinch; vertical stays native scroll |
+
+### What this demo deliberately does not claim
+
+- Frame rates on real GPU hardware (every frame in the test session was rendered by SwiftShader software WebGL).
+- Interaction video recording (the harness captures stills, not screen video).
+- Any hardware, infrastructure, or benchmark-rig specifics.
 
 ## Run it
 
@@ -134,3 +168,7 @@ Performance was **not** measured on real GPU hardware; every frame above was
 rendered by SwiftShader software WebGL, so frame-rate claims would be meaningless.
 All screenshots were captured through headless Edge for the same reason (Chrome
 on this host blocks DevTools remote debugging).
+
+Screenshot evidence (`shots/`, ~8 MB) is gitignored but regenerable with
+`node shots.mjs`; the six defects listed in the metrics table were each caught in
+these passes and fixed before the initial commit.
