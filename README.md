@@ -1,13 +1,23 @@
 # OBLIQUE — Light Engine No. 01
 
-> **About this repository**
+> **▶ Live demo — try it here:** <https://markstachowski.github.io/qwen4-light-engine-demo/>
+>
+> Open it in any modern browser — nothing to install, no backend, no keys.
+> Share the link with anyone, anywhere. Add `?review=1` for the fixed,
+> reproducible review state (see [Review mode](#review-mode)).
+
+> **About this repository — a one-shot test**
 >
 > This is a capability demo built end-to-end to test **Qwen4** open-weight models
 > on in-house hardware: a complete, production-shaped 3D product experience —
 > design, implementation, build, and deployment — produced to evaluate the model's
-> engineering range in one realistic project. It is published as-is, as evidence
-> of that test. No hardware, infrastructure, or evaluation specifics are included
-> here, intentionally.
+> engineering range in one realistic project.
+>
+> **It was prompted once.** A single prompt produced this entire project, and no
+> human bugfixes, patches, refactors, or manual edits were applied afterwards.
+> What is published here is exactly what the model produced, shipped as-is, as
+> evidence of that one-shot test. No hardware, infrastructure, or evaluation
+> specifics are included here, intentionally.
 
 A single-page, real-time 3D product experience for a fictional collectible kinetic
 optical instrument. Four chapters — Exhibition, Anatomy, Instrument, Edition — share
