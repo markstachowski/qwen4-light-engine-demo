@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>OBLIQUE — Light Engine No. 01</title>
+<meta name="description" content="OBLIQUE presents Light Engine No. 01, a collectible kinetic optical instrument. A collectible instrument that shapes light through precision mechanical movement." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141311'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23D8B98E' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23D98E32'/%3E%3C/svg%3E" />
+</head>
+<body class="chapter-exhibition">
+
+<div id="loader" role="status" aria-live="polite">
+  <div class="loader-mark">OBLIQUE</div>
+  <div class="loader-line"><span></span></div>
+  <div class="loader-note">Preparing the instrument</div>
+</div>
+
+<canvas id="stage" aria-label="Live three-dimensional view of Light Engine No. 01" role="img"></canvas>
+
+<div id="label-layer" aria-hidden="true">
+  <svg id="label-lines"></svg>
+</div>
+
+<header id="nav">
+  <a class="wordmark" href="#exhibition" data-nav>OBLIQUE</a>
+  <nav aria-label="Chapters">
+    <ul id="nav-links">
+      <li><a href="#exhibition" data-nav data-chapter="exhibition">Exhibition</a></li>
+      <li><a href="#anatomy" data-nav data-chapter="anatomy">Anatomy</a></li>
+      <li><a href="#instrument" data-nav data-chapter="instrument">Instrument</a></li>
+      <li><a href="#edition" data-nav data-chapter="edition">Edition</a></li>
+    </ul>
+  </nav>
+  <div class="nav-right">
+    <button id="motion-toggle" class="icon-btn" type="button" aria-pressed="false" aria-label="Pause ambient motion" title="Pause ambient motion">
+      <svg class="ic ic-pause" viewBox="0 0 16 16" aria-hidden="true"><rect x="4" y="3" width="3" height="10" rx="0.8"/><rect x="9" y="3" width="3" height="10" rx="0.8"/></svg>
+      <svg class="ic ic-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.4v9.2c0 .8.9 1.3 1.6.9l7-4.6c.6-.4.6-1.4 0-1.8l-7-4.6C5.9 2.1 5 2.6 5 3.4z"/></svg>
+      <span class="icon-btn-label">Motion</span>
+    </button>
+    <button id="menu-toggle" class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open chapter menu">
+      <svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="4" width="12" height="1.6" rx="0.8"/><rect x="2" y="10.4" width="12" height="1.6" rx="0.8"/></svg>
+    </button>
+  </div>
+  <div id="mobile-menu" hidden>
+    <a href="#exhibition" data-nav>Exhibition</a>
+    <a href="#anatomy" data-nav>Anatomy</a>
+    <a href="#instrument" data-nav>Instrument</a>
+    <a href="#edition" data-nav>Edition</a>
+  </div>
+</header>
+
+<main>
+  <!-- ============ 01 EXHIBITION ============ -->
+  <section id="exhibition" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="kicker">OBLIQUE · independent atelier for kinetic optics</p>
+      <h1 id="hero-title">Light<br /><em>Engine</em> <span class="no">No.&nbsp;01</span></h1>
+      <p class="statement">A collectible instrument that shapes light through precision mechanical movement. Nine blades, three gimbals, one quiet source — calibrated by hand and editioned in small numbers.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#instrument" data-nav>Inspect the instrument</a>
+        <a class="btn btn-ghost" href="#anatomy" data-nav>Study the anatomy</a>
+      </div>
+    </div>
+    <div class="hero-foot">
+      <p class="mono hero-meta" id="hero-meta">N° 01 — CHALK / CHAMPAGNE — ƒ/2.0–ƒ/16</p>
+      <p class="mono scroll-hint" aria-hidden="true">Scroll<span class="scroll-bar"></span></p>
+    </div>
+  </section>
+
+  <!-- ============ 02 ANATOMY ============ -->
+  <section id="anatomy" aria-labelledby="anatomy-title">
+    <div class="anatomy-track">
+      <div class="anatomy-sticky">
+        <div class="anatomy-head">
+          <p class="kicker">02 · Anatomy</p>
+          <h2 id="anatomy-title">How the engine is put together</h2>
+        </div>
+        <div class="plates" id="plates">
+          <article class="plate is-active" data-plate="0">
+            <h3><span class="plate-no">01</span>Structure</h3>
+            <p>A warm-cast mineral plinth grounds a milled champagne yoke. Trunnion bosses carry the first gimbal; every joint is pinned, indexed and reachable with a single driver.</p>
+          </article>
+          <article class="plate" data-plate="1">
+            <h3><span class="plate-no">02</span>Movement</h3>
+            <p>Three nested bands turn on perpendicular pins — tilt, swivel, index. The travel is damped and mechanical: the instrument settles where it is pointed, never where it is pushed.</p>
+          </article>
+          <article class="plate" data-plate="2">
+            <h3><span class="plate-no">03</span>Optics</h3>
+            <p>A biconvex core sits in a knurled bezel above a nine-blade iris. Opening the blades widens the signature cast on the basalt plate; closing them tightens it to a point.</p>
+          </article>
+        </div>
+        <div class="anatomy-control">
+          <button id="explode-toggle" class="btn btn-toggle" type="button" aria-pressed="false">
+            <span class="toggle-dot" aria-hidden="true"></span>
+            <span class="toggle-text">Exploded view</span>
+          </button>
+          <p class="mono control-note" id="explode-note">Assembled — components seated</p>
+        </div>
+      </div>
+    </div>
+    <div class="component-index">
+      <p class="kicker">Component index</p>
+      <ol id="component-list">
+        <li id="cmp-plinth"><span class="cmp-no">01</span><div><h3>Mineral plinth</h3><p>Warm-cast mineral composite, honed face and chamfered edges. The base plate carries the edition number, cut in the same pour.</p></div></li>
+        <li id="cmp-yoke"><span class="cmp-no">02</span><div><h3>Gimbal yoke</h3><p>Milled yoke with trunnion bosses, a knurled trim knob and a jewelled index light that warms as the aperture opens.</p></div></li>
+        <li id="cmp-ring"><span class="cmp-no">03</span><div><h3>Outer gimbal ring</h3><p>Champagne band with an engraved degree scale, pin-jointed to the yoke and to the second band on its twelve-and-six axis.</p></div></li>
+        <li id="cmp-core"><span class="cmp-no">04</span><div><h3>Optical core</h3><p>Fifty-two millimetre biconvex lens in a knurled bezel, wrapped around a warm 2200&nbsp;K light seed.</p></div></li>
+        <li id="cmp-iris"><span class="cmp-no">05</span><div><h3>Iris diaphragm</h3><p>Nine blackened blades, indexed ƒ/2.0 to ƒ/16. The blade curve is the instrument’s signature: fast when open, exact when stopped.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ 03 INSTRUMENT ============ -->
+  <section id="instrument" aria-labelledby="instrument-title">
+    <div class="instrument-head">
+      <p class="kicker">03 · Instrument</p>
+      <h2 id="instrument-title">Inspect and configure</h2>
+      <p class="mono drag-hint" id="drag-hint">Drag to rotate · pinch or slider to zoom</p>
+    </div>
+    <div class="panel" id="panel" role="group" aria-label="Instrument configuration">
+      <fieldset class="panel-group">
+        <legend>Camera</legend>
+        <div class="seg" role="group" aria-label="Camera presets">
+          <button type="button" class="seg-btn is-active" data-preset="three-quarter" aria-pressed="true">Three-quarter</button>
+          <button type="button" class="seg-btn" data-preset="macro" aria-pressed="false">Aperture macro</button>
+          <button type="button" class="seg-btn" data-preset="profile" aria-pressed="false">Profile</button>
+        </div>
+        <label class="slider-row" for="zoom">
+          <span class="slider-name">Zoom</span>
+          <input id="zoom" type="range" min="0" max="100" step="1" value="50" />
+        </label>
+      </fieldset>
+      <fieldset class="panel-group">
+        <legend>Finish</legend>
+        <div class="finishes" role="group" aria-label="Finish">
+          <button type="button" class="swatch is-active" data-finish="chalk" aria-pressed="true">
+            <span class="swatch-chip chip-chalk" aria-hidden="true"></span>
+            <span class="swatch-name">Chalk</span><span class="swatch-sub">Champagne metal</span>
+          </button>
+          <button type="button" class="swatch" data-finish="graphite" aria-pressed="false">
+            <span class="swatch-chip chip-graphite" aria-hidden="true"></span>
+            <span class="swatch-name">Graphite</span><span class="swatch-sub">Blackened steel</span>
+          </button>
+          <button type="button" class="swatch" data-finish="oxide" aria-pressed="false">
+            <span class="swatch-chip chip-oxide" aria-hidden="true"></span>
+            <span class="swatch-name">Oxide</span><span class="swatch-sub">Copper metal</span>
+          </button>
+        </div>
+      </fieldset>
+      <fieldset class="panel-group">
+        <legend>Aperture</legend>
+        <label class="slider-row" for="aperture">
+          <span class="slider-name">Iris</span>
+          <input id="aperture" type="range" min="0" max="100" step="1" value="50" aria-describedby="aperture-read" />
+          <output id="aperture-read" class="mono" for="aperture">ƒ/5.6</output>
+        </label>
+      </fieldset>
+      <fieldset class="panel-group">
+        <legend>Assembly</legend>
+        <div class="panel-toggles">
+          <button id="explode-toggle-2" class="btn btn-toggle" type="button" aria-pressed="false">
+            <span class="toggle-dot" aria-hidden="true"></span>
+            <span class="toggle-text">Exploded view</span>
+          </button>
+          <button id="motion-toggle-2" class="btn btn-toggle" type="button" aria-pressed="false">
+            <span class="toggle-dot" aria-hidden="true"></span>
+            <span class="toggle-text">Ambient motion</span>
+          </button>
+        </div>
+      </fieldset>
+      <div class="panel-foot">
+        <button id="reset" class="btn btn-ghost btn-reset" type="button">Reset experience</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 04 EDITION ============ -->
+  <section id="edition" aria-labelledby="edition-title">
+    <div class="edition-inner">
+      <p class="kicker">04 · Edition</p>
+      <h2 id="edition-title">The specification</h2>
+      <p class="edition-lede">Each engine is finished, aligned and calibrated to its own plate signature. One hundred and twenty pieces; no two signatures alike.</p>
+      <dl class="specs">
+        <div class="spec"><dt>Overall</dt><dd>214 mm high · 168 × 122 mm footprint · 1.94 kg</dd></div>
+        <div class="spec"><dt>Optical core</dt><dd>52 mm biconvex, doubly coated · 2200 K warm seed</dd></div>
+        <div class="spec"><dt>Iris</dt><dd>Nine blades · ƒ/2.0 – ƒ/16 · click-indexed</dd></div>
+        <div class="spec"><dt>Gimbals</dt><dd>Three axes, pin-jointed · ±24° damped travel</dd></div>
+        <div class="spec"><dt>Plinth</dt><dd>Cast mineral composite, honed · edition plate in the pour</dd></div>
+        <div class="spec"><dt>Finishes</dt><dd>Chalk / champagne · Graphite / blackened · Oxide / copper</dd></div>
+        <div class="spec"><dt>Edition</dt><dd>120 numbered pieces · driver-set service joints</dd></div>
+      </dl>
+      <div class="material-samples" aria-label="Material samples">
+        <span class="sample sample-mineral"></span>
+        <span class="sample sample-champagne"></span>
+        <span class="sample sample-graphite"></span>
+        <span class="sample sample-oxide"></span>
+        <span class="sample-note mono">Mineral · champagne · blackened steel · copper</span>
+      </div>
+      <button id="view-edition" class="btn btn-primary btn-dark" type="button">View your edition</button>
+    </div>
+    <footer class="colophon">
+      <p class="mono">OBLIQUE is a fictional atelier. Light Engine No. 01 is an original design, rendered live in your browser.</p>
+      <nav aria-label="Footer"><ul class="foot-links">
+        <li><a href="#exhibition" data-nav>Exhibition</a></li>
+        <li><a href="#anatomy" data-nav>Anatomy</a></li>
+        <li><a href="#instrument" data-nav>Instrument</a></li>
+        <li><a href="#edition" data-nav>Edition</a></li>
+      </ul></nav>
+      <p class="mono colophon-fine">© MMXXVI Oblique Atelier — set in Fraunces, Archivo and IBM Plex Mono</p>
+    </footer>
+  </section>
+</main>
+
+<!-- ============ FALLBACK (no WebGL) ============ -->
+<section id="fallback" hidden aria-labelledby="fallback-title">
+  <div class="fallback-inner">
+    <p class="kicker">Interactive view unavailable</p>
+    <h2 id="fallback-title">The instrument, in elevation</h2>
+    <p>Your browser could not start the real-time renderer, so the live view is replaced by this drawn elevation. Everything else — the component index, the specification and your edition summary — remains available.</p>
+    <svg class="elevation" viewBox="0 0 320 300" role="img" aria-label="Line elevation of Light Engine No. 01: plinth, yoke, three gimbal rings, optical core and iris">
+      <g fill="none" stroke="currentColor" stroke-width="1.4">
+        <path d="M60 268 h200 v-22 h-200 z" /><path d="M74 246 h172 v-14 h-172 z" />
+        <path d="M148 232 h24 v-26 h-24 z" />
+        <path d="M112 206 v-52 M208 206 v-52 M112 206 h96" />
+        <circle cx="160" cy="132" r="62" /><circle cx="160" cy="132" r="50" />
+        <ellipse cx="160" cy="132" rx="38" ry="50" /><ellipse cx="160" cy="132" rx="50" ry="38" />
+        <circle cx="160" cy="132" r="26" /><circle cx="160" cy="132" r="20" />
+        <g stroke-width="1">
+          <path d="M160 112 l14 8 M180 132 l-8 14 M160 152 l-14 -8 M140 132 l8 -14" />
+        </g>
+        <path d="M98 132 h-14 M236 132 h-14" stroke-width="2" />
+      </g>
+    </svg>
+    <p class="mono">Fig. 01 — elevation, aperture closed. Drag, presets and finish switching require WebGL.</p>
+  </div>
+</section>
+
+<!-- ============ EDITION DIALOG ============ -->
+<dialog id="edition-dialog" aria-labelledby="dialog-title">
+  <div class="dialog-inner">
+    <p class="kicker">OBLIQUE · edition summary</p>
+    <h2 id="dialog-title">Your edition</h2>
+    <p class="dialog-ref mono" id="dialog-ref">OBL–LE01–0000</p>
+    <dl class="dialog-summary" id="dialog-summary"></dl>
+    <div class="dialog-actions">
+      <button id="copy-json" class="btn btn-primary btn-dark" type="button">Copy as JSON</button>
+      <button id="download-json" class="btn btn-ghost btn-dark" type="button">Download .json</button>
+    </div>
+    <p class="dialog-status mono" id="dialog-status" role="status" aria-live="polite"></p>
+    <button id="dialog-close" class="dialog-close" type="button" aria-label="Close edition summary">
+      <svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg>
+    </button>
+  </div>
+</dialog>
+
+<noscript>
+  <div class="noscript-note">OBLIQUE — Light Engine No. 01 needs JavaScript for the live instrument view. The specification and edition details remain in the page below.</div>
+</noscript>
+
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "name": "oblique-light-engine",
+  "version": "1.0.0",
+  "description": "OBLIQUE — Light Engine No. 01 : a live 3D product experience, built as a Qwen4 open-weight capability demo on in-house hardware",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "check": "tsc --noEmit && vite build"
+  },
+  "type": "module",
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "playwright-core": "^1.66.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  },
+  "private": true
+}
